@@ -87,6 +87,8 @@ pip install -r requirements.txt
 
 Start MinIO:
 
+Configure the docker-compose.yml
+
 ```bash
 docker compose up -d
 ```
@@ -104,11 +106,7 @@ username: minioadmin
 password: minioadmin
 ```
 
-Create a bucket named:
-
-```text
-ccbd-project
-```
+Create a bucket <bucket name>
 
 ---
 
@@ -120,7 +118,7 @@ Create `.env.minio` in the project root:
 MINIO_ENDPOINT_URL=http://localhost:9000
 MINIO_ACCESS_KEY=minioadmin
 MINIO_SECRET_KEY=minioadmin
-MINIO_BUCKET=ccbd-project
+MINIO_BUCKET= <bucket name>
 MINIO_REGION=us-east-1
 ```
 
@@ -151,9 +149,9 @@ python src/dataset_gen.py --label S --chunk-rows 1000000 --seed 42 --single-file
 Generate all sizes:
 
 ```bash
-python src/dataset_gen.py --label S --chunk-rows 1000000 --seed 42 --single-file
-python src/dataset_gen.py --label M --chunk-rows 1000000 --seed 42 --single-file
-python src/dataset_gen.py --label L --chunk-rows 1000000 --seed 42 --single-file
+python src/dataset_gen.py --label S --chunk-rows 5000000 --seed 42 --single-file
+python src/dataset_gen.py --label M --chunk-rows 5000000 --seed 42 --single-file
+python src/dataset_gen.py --label L --chunk-rows 5000000 --seed 42 --single-file
 ```
 
 This creates local CSV and Parquet files:
