@@ -235,14 +235,14 @@ Expected behavior:
 Run the benchmark for both CSV and Parquet:
 
 ```bash
-python src/bench.py --storage minio --size S --file-type both --operation all --clean
+python src/bench.py --storage minio --size S 
 ```
 
 For larger sizes:
 
 ```bash
-python src/bench.py --storage minio --size M --file-type both --operation all --clean
-python src/bench.py --storage minio --size L --file-type both --operation all --clean
+python src/bench.py --storage minio --size M 
+python src/bench.py --storage minio --size L 
 ```
 
 The command performs:
@@ -306,14 +306,14 @@ Expected behavior:
 ### Step 5: Run the full benchmark on Azure
 
 ```bash
-python src/bench.py --storage azure --size S --file-type both --operation all --clean
+python src/bench.py --storage azure --size S 
 ```
 
 For larger sizes:
 
 ```bash
-python src/bench.py --storage azure --size M --file-type both --operation all --clean
-python src/bench.py --storage azure --size L --file-type both --operation all --clean
+python src/bench.py --storage azure --size M 
+python src/bench.py --storage azure --size L 
 ```
 
 The benchmark writes results to:
@@ -403,14 +403,14 @@ Expected behavior:
 ### Step 5: Run the full benchmark on AWS
 
 ```bash
-python src/bench.py --storage aws --size S --file-type both --operation all --clean
+python src/bench.py --storage aws --size S 
 ```
 
 For larger sizes:
 
 ```bash
-python src/bench.py --storage aws --size M --file-type both --operation all --clean
-python src/bench.py --storage aws --size L --file-type both --operation all --clean
+python src/bench.py --storage aws --size M 
+python src/bench.py --storage aws --size L
 ```
 
 ---
