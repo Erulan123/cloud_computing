@@ -149,7 +149,7 @@ Example:
 MINIO_ENDPOINT=http://localhost:9000
 MINIO_ACCESS_KEY=minioadmin
 MINIO_SECRET_KEY=minioadmin
-MINIO_BUCKET=ccbd
+MINIO_BUCKET=<minio_bucket>
 MINIO_REGION=eu-central-1
 
 # -----------------------
