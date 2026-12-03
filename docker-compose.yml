@@ -1,7 +1,7 @@
 services:
   minio:
-    image: minio/minio
-    container_name: v1-minio
+    image: minio/minio:latest
+    container_name: minio_v1
     ports:
       - "9000:9000"
       - "9001:9001"

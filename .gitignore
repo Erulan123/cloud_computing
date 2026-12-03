@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# Generated data (can be tens of GB)
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editor / OS
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+*.zip
